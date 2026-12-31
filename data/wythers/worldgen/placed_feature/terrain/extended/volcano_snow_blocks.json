@@ -107,5 +107,10 @@
       "half_height": 4
     }
   },
-  "placement": []
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 0
+    }
+  ]
 }
