@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "Fixes Wythers' Overhauled Overworld terrain/extended and terrain/local placed features bleeding into other biomes or lowlands by appending minecraft:biome placement filters."
+  }
+}
